@@ -393,7 +393,7 @@
   // THEME
   const root = document.documentElement;
   const toggle = document.getElementById('themeToggle');
-  // const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
   const saved = localStorage.getItem('theme');
   const initial = saved || (prefersDark ? 'dark' : 'light');
   if (initial === 'dark') root.setAttribute('data-theme', 'dark');
